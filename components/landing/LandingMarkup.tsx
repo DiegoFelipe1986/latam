@@ -14,19 +14,6 @@ export function LandingMarkup() {
         </defs>
       </svg>
 
-      <header className="site-header wrap">
-        <a href="#inicio" aria-label="Ir al inicio">
-          <img src="/logo.png" width={180} height={64} alt="Latam Sistem S.A.S." />
-        </a>
-        <nav className="nav" aria-label="Principal">
-          <a className="nav-link" href="#inicio">Inicio</a>
-          <a className="nav-link" href="#innovacion">Innovación</a>
-          <a className="nav-link" href="#soluciones">Soluciones</a>
-          <a className="nav-link" href="#resultados">Resultados</a>
-          <a className="btn btn-dark" href="#contacto">Contáctanos</a>
-        </nav>
-      </header>
-
       <main>
         <section id="inicio" className="hero">
           <div className="hero-bg" data-parallax-bg aria-hidden="true"></div>
